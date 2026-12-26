@@ -16,6 +16,10 @@ Event experiences often feel digital and disposable. Stitchroom turns any pictur
 - Watch it turn into embroidery, stitch by stitch
 - Recolor and animate the result
 
+## Run it
+
+The whole playground ships as one self-contained file, [`index.html`](index.html): open it in a modern browser, no install or build step. It is the single-file build of the app, including its stitch library and colour presets.
+
 ## How I built it
 
 I design the way I'd brief a team, then let AI do the typing.
